@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jinnbones.github.io/homeguides/sitemap.xml
